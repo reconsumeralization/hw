@@ -62,7 +62,7 @@
     "@tiptap/extension-youtube": "^2.4.0",
     "@tiptap/pm": "^2.1.7",
     "@tiptap/react": "^2.1.7",
-    "@tiptap/starter-kit": "^2.1.7",
+    "@tiptap/starter-kit": "^2.26.1",
     "@tiptap/suggestion": "^2.1.7",
     "@types/node": "18.15.3",
     "cmdk": "^0.2.1",
